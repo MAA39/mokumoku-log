@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>もくもくログ</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Mokumoku Study</p>
+          <h1>もくもくログ</h1>
+        </div>
+      </header>
+
+      <section class="summary-grid" aria-label="集計">
+        <div class="summary-card">
+          <span class="summary-label">参加</span>
+          <strong id="totalCount">0回</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">合計</span>
+          <strong id="totalTime">0時間00分</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">今月</span>
+          <strong id="monthlyCount">0回</strong>
+        </div>
+      </section>
+
+      <form id="logForm" class="log-form">
+        <input type="hidden" id="editingId">
+
+        <label>
+          日付
+          <input type="date" id="dateInput" required>
+        </label>
+
+        <div class="time-row">
+          <label>
+            開始
+            <input type="time" id="startInput" required>
+          </label>
+          <label>
+            終了
+            <input type="time" id="endInput" required>
+          </label>
+        </div>
+
+        <label>
+          勉強内容
+          <input type="text" id="topicInput" placeholder="JavaScript / 課題制作など" required>
+        </label>
+
+        <label>
+          メモ
+          <textarea id="memoInput" rows="3" placeholder="今日やったことを短くメモ"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" id="submitButton">記録する</button>
+          <button type="button" id="cancelEditButton" class="secondary-button" hidden>キャンセル</button>
+        </div>
+        <p id="message" class="message" role="status"></p>
+      </form>
+
+      <section class="log-section">
+        <div class="section-heading">
+          <h2>参加履歴</h2>
+          <button type="button" id="clearAllButton" class="text-button">全削除</button>
+        </div>
+        <div id="logList" class="log-list"></div>
+      </section>
+    </main>
+
+    <script src="vendor/jquery-3.7.1.min.js"></script>
+    <script src="popup-utils.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

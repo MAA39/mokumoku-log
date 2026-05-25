@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  min-height: 560px;
+  margin: 0;
+  background: #f6f2ea;
+  color: #202124;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  padding: 16px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: #7a5f2a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.summary-card {
+  min-height: 68px;
+  padding: 10px;
+  border: 1px solid #e0d7c8;
+  border-radius: 8px;
+  background: #fffaf2;
+}
+
+.summary-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #6b6257;
+  font-size: 12px;
+}
+
+.summary-card strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.log-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #e0d7c8;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+label {
+  display: grid;
+  gap: 5px;
+  color: #4c443a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #cfc7ba;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fffdf9;
+  color: #202124;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.time-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  min-height: 36px;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#submitButton {
+  flex: 1;
+  background: #1f7a5a;
+  color: #ffffff;
+}
+
+.secondary-button {
+  background: #e9e2d8;
+  color: #302a22;
+}
+
+.text-button {
+  min-height: auto;
+  padding: 4px 0;
+  background: transparent;
+  color: #9a3f32;
+  font-size: 12px;
+}
+
+.message {
+  min-height: 18px;
+  font-size: 12px;
+}
+
+.message.is-error {
+  color: #b42318;
+}
+
+.message.is-success {
+  color: #1f7a5a;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.section-heading h2 {
+  font-size: 15px;
+}
+
+.log-list {
+  display: grid;
+  gap: 8px;
+  max-height: 260px;
+  overflow: auto;
+  padding-right: 2px;
+}
+
+.empty-state {
+  padding: 18px 10px;
+  border: 1px dashed #d8cbbb;
+  border-radius: 8px;
+  color: #6b6257;
+  text-align: center;
+}
+
+.log-item {
+  padding: 10px;
+  border: 1px solid #e0d7c8;
+  border-radius: 8px;
+  background: #fffdf9;
+}
+
+.log-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.log-date {
+  color: #74695d;
+  font-size: 12px;
+}
+
+.log-item h3 {
+  margin-top: 3px;
+  font-size: 15px;
+}
+
+.log-memo {
+  margin-top: 5px;
+  color: #4c443a;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.log-minutes {
+  flex: 0 0 auto;
+  color: #1f7a5a;
+  font-size: 13px;
+}
+
+.log-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.edit-button {
+  background: #e7f0ec;
+  color: #1f6049;
+}
+
+.delete-button {
+  background: #f5dfdb;
+  color: #9a3f32;
+}
